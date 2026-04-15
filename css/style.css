@@ -1,0 +1,38 @@
+@charset "UTF-8";
+
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    letter-spacing: 0.02em;
+}
+.gradient-bg {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+.cursor-grabbing {
+    user-select: none;
+    -webkit-user-select: none; /* Safari用 */
+}
+.rotate-180 {
+    transform: rotate(180deg);
+}
+
+/* スクロール前（透明で少し下に配置） */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+/* スクロール後（表示される状態） */
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* カードのホバー演出 */
+.vision-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.vision-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}

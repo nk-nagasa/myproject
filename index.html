@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/index.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold text-indigo-600">K.Takaya</span>
+
+            <div class="space-x-6 text-sm font-medium">
+                <a href="#about" class="hover:text-indigo-600">自己PR</a>
+                <a href="#projects" class="hover:text-indigo-600">実績</a>
+                <a href="#skills" class="hover:text-indigo-600">スキル</a>
+                <a href="#vision" class="hover:text-indigo-600">目標</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-slate-900 text-green-400 py-32 px-6 font-mono relative overflow-hidden">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-left mb-4 opacity-50 text-xs">// Portfolio Status: Active</div>
+            <div class="text-3xl md:text-5xl font-bold mb-6">
+                <span id="typing-text"></span><span class="animate-pulse">_</span>
+            </div>
+            <p class="text-slate-400 text-lg md:text-xl leading-relaxed mb-8">
+                8年のキャリア、15以上のプロジェクト。<br>
+                課題解決に最適なコードを書き続けます。
+            </p>
+            <div class="flex gap-4">
+                <a href="#projects" class="border border-green-400 text-green-400 px-6 py-2 rounded hover:bg-green-400 hover:text-slate-900 transition font-bold">VIEW PROJECTS</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-20 px-6 bg-white">
+        <div class="max-w-4xl mx-auto reveal">
+            <h2 class="text-3xl font-bold mb-10 text-center text-slate-800">自己PR</h2>
+            <div class="bg-indigo-50 p-8 rounded-2xl border-l-8 border-indigo-600 shadow-sm">
+                <h3 class="text-xl font-bold mb-4 text-indigo-900">現場主義の課題解決力と、一気通貫の開発経験</h3>
+                <p class="text-slate-700 leading-relaxed mb-6">
+                    私は機械メンテナンス職として7年弱、現場の最前線でトラブルシューティングに従事してきました。その経験から培った「問題の本質を見極め、確実に解決する」という姿勢を軸に、IT業界へ転身。現在まで8年間のキャリアを積み上げてきました。
+                </p>
+                <p class="text-slate-700 leading-relaxed">
+                    これまでに、人材派遣、損保、案件管理など多岐にわたるシステムの開発に携わり、**要件定義・設計といった上流工程から、実装、リリース、そして稼働後の保守・インシデント対応まで**、すべての工程を経験しています。
+                    <br><br>
+                    「ただ作る」だけでなく、運用フェーズを見据えた堅実な設計・実装を得意としており、これまでのプロジェクトでも「状況に応じた最適な解決策」を提案し、安定稼働に貢献してきました。
+                </p>
+                
+                <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-white p-4 rounded-lg text-center border border-indigo-100">
+                        <span class="text-2xl mb-2 block">🎯</span>
+                        <span class="font-bold text-sm">上流から下流まで</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg text-center border border-indigo-100">
+                        <span class="text-2xl mb-2 block">🛠️</span>
+                        <span class="font-bold text-sm">高いデバッグ能力</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg text-center border border-indigo-100">
+                        <span class="text-2xl mb-2 block">🚀</span>
+                        <span class="font-bold text-sm">技術への柔軟な適応</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-6 max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 text-center">開発実績</h2>
+        
+        <div class="space-y-4">
+
+            <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-sm">
+                <button class="accordion-btn w-full flex justify-between items-center p-6 text-left hover:bg-slate-50 transition">
+                    <div>
+                        <span class="text-xs font-bold text-indigo-600 block mb-1">2024.12 - 2025.06</span>
+                        <h3 class="text-xl font-bold text-slate-900">大手人材派遣システムの機能改修</h3>
+                    </div>
+                    <span class="text-slate-400 transform transition-transform duration-300">▼</span>
+                </button>
+                <div class="accordion-content hidden p-6 border-t border-slate-100 bg-slate-50 text-sm">
+                    <p class="text-slate-700 mb-4">要件定義資料に基づく設計書作成、実装、SQLによるリリース作業、運用保守まで担当。既存システムの複雑なロジック改修と、リリース後のインシデント対応を行いました。</p>
+                    <div class="grid grid-cols-2 gap-y-2 mb-4">
+                        <div><strong>OS:</strong> Win11/Linux</div><div><strong>フェーズ:</strong> 設計〜保守</div>
+                        <div><strong>言語:</strong> PHP(Smarty)</div><div><strong>DB:</strong> MySQL</div>
+                    </div>
+                    <div class="flex flex-wrap gap-2"><span class="skill-tag">PHP</span><span class="skill-tag">Smarty</span><span class="skill-tag">MySQL</span><span class="skill-tag">Shell</span></div>
+                </div>
+            </div>
+
+            <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-sm">
+                <button class="accordion-btn w-full flex justify-between items-center p-6 text-left hover:bg-slate-50 transition">
+                    <div>
+                        <span class="text-xs font-bold text-indigo-600 block mb-1">2023.06 - 2023.10</span>
+                        <h3 class="text-xl font-bold text-slate-900">案件管理システムのReact移行・プロトタイプ開発</h3>
+                    </div>
+                    <span class="text-slate-400 transform transition-transform duration-300">▼</span>
+                </button>
+                <div class="accordion-content hidden p-6 border-t border-slate-100 bg-slate-50 text-sm">
+                    <p class="text-slate-700 mb-4">Laravelで動作する既存システムのフロントエンドをReactへ刷新するための調査・試作を担当。TypeScriptを導入し、開発環境の構築とナレッジ共有を行いました。</p>
+                    <div class="flex flex-wrap gap-2"><span class="skill-tag">React</span><span class="skill-tag">TypeScript</span><span class="skill-tag">Laravel</span></div>
+                </div>
+            </div>
+
+            <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-sm">
+                <button class="accordion-btn w-full flex justify-between items-center p-6 text-left hover:bg-slate-50 transition">
+                    <div>
+                        <span class="text-xs font-bold text-indigo-600 block mb-1">2023.02 - 2023.05</span>
+                        <h3 class="text-xl font-bold text-slate-900">人事給与システムの運営・保守</h3>
+                    </div>
+                    <span class="text-slate-400 transform transition-transform duration-300">▼</span>
+                </button>
+                <div class="accordion-content hidden p-6 border-t border-slate-100 bg-slate-50 text-sm">
+                    <p class="text-slate-700 mb-4">Java（AuroraDB/AWS）で構成された人事給与システムの運営保守。テスト環境への接続確認や、本番データの整合性チェックを担当。</p>
+                    <div class="flex flex-wrap gap-2"><span class="skill-tag">Java</span><span class="skill-tag">AWS</span><span class="skill-tag">AuroraDB</span></div>
+                </div>
+            </div>
+
+            <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-sm">
+                <button class="accordion-btn w-full flex justify-between items-center p-6 text-left hover:bg-slate-50 transition">
+                    <div>
+                        <span class="text-xs font-bold text-indigo-600 block mb-1">2022.11 - 2022.12</span>
+                        <h3 class="text-xl font-bold text-slate-900">国家資格システム（マイナポータル連携）の新規開発</h3>
+                    </div>
+                    <span class="text-slate-400 transform transition-transform duration-300">▼</span>
+                </button>
+                <div class="accordion-content hidden p-6 border-t border-slate-100 bg-slate-50 text-sm">
+                    <p class="text-slate-700 mb-4">要件定義フェーズにて機能フロー、画面一覧、バッチ一覧、外部IF一覧の作成を担当。行政APIとの連携仕様の整理を行いました。</p>
+                    <div class="flex flex-wrap gap-2"><span class="skill-tag">要件定義</span><span class="skill-tag">Java</span></div>
+                </div>
+            </div>
+
+            <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-sm">
+                <button class="accordion-btn w-full flex justify-between items-center p-6 text-left hover:bg-slate-50 transition">
+                    <div>
+                        <span class="text-xs font-bold text-indigo-600 block mb-1">2022.05 - 2022.10</span>
+                        <h3 class="text-xl font-bold text-slate-900">自動車損保システムの刷新（外部設計・内部設計）</h3>
+                    </div>
+                    <span class="text-slate-400 transform transition-transform duration-300">▼</span>
+                </button>
+                <div class="accordion-content hidden p-6 border-t border-slate-100 bg-slate-50 text-sm">
+                    <p class="text-slate-700 mb-4">既存システムの刷新プロジェクト。外部設計（IF定義書作成）から内部設計（ロジック定義のブラッシュアップ）までをJava環境で担当。</p>
+                    <div class="flex flex-wrap gap-2"><span class="skill-tag">Java</span><span class="skill-tag">外部設計</span><span class="skill-tag">内部設計</span></div>
+                </div>
+            </div>
+
+            <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-sm">
+                <button class="accordion-btn w-full flex justify-between items-center p-6 text-left hover:bg-slate-50 transition">
+                    <div>
+                        <span class="text-xs font-bold text-indigo-600 block mb-1">2022.01 - 2022.04</span>
+                        <h3 class="text-xl font-bold text-slate-900">卸売業界向け基幹システム改修</h3>
+                    </div>
+                    <span class="text-slate-400 transform transition-transform duration-300">▼</span>
+                </button>
+                <div class="accordion-content hidden p-6 border-t border-slate-100 bg-slate-50 text-sm">
+                    <p class="text-slate-700 mb-4">出荷請求データの一元管理化。基本設計から詳細設計（処理仕様、項目移送表作成）を担当しました。</p>
+                    <div class="flex flex-wrap gap-2"><span class="skill-tag">Java</span><span class="skill-tag">基本設計</span></div>
+                </div>
+            </div>
+
+            <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-sm">
+                <button class="accordion-btn w-full flex justify-between items-center p-6 text-left hover:bg-slate-50 transition">
+                    <div>
+                        <span class="text-xs font-bold text-indigo-600 block mb-1">2021.01 - 2021.09</span>
+                        <h3 class="text-xl font-bold text-slate-900">ServiceNow導入支援・移行プロジェクト</h3>
+                    </div>
+                    <span class="text-slate-400 transform transition-transform duration-300">▼</span>
+                </button>
+                <div class="accordion-content hidden p-6 border-t border-slate-100 bg-slate-50 text-sm">
+                    <p class="text-slate-700 mb-4">既存のインシデント管理等からServiceNowへの移行を支援。導入設定、手順書作成、運用フローの構築を担当。</p>
+                    <div class="flex flex-wrap gap-2"><span class="skill-tag">ServiceNow</span><span class="skill-tag">導入支援</span></div>
+                </div>
+            </div>
+
+            <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-sm">
+                <button class="accordion-btn w-full flex justify-between items-center p-6 text-left hover:bg-slate-50 transition">
+                    <div>
+                        <span class="text-xs font-bold text-indigo-600 block mb-1">2020.01 - 2020.12</span>
+                        <h3 class="text-xl font-bold text-slate-900">生産管理システム改修・ラーニングサイト運営</h3>
+                    </div>
+                    <span class="text-slate-400 transform transition-transform duration-300">▼</span>
+                </button>
+                <div class="accordion-content hidden p-6 border-t border-slate-100 bg-slate-50 text-sm">
+                    <p class="text-slate-700 mb-4">PHPを用いた生産管理システムの改修、およびVue.js/TypeScriptを用いた社内向けラーニングサイトのフロントエンド実装を担当。</p>
+                    <div class="flex flex-wrap gap-2"><span class="skill-tag">PHP</span><span class="skill-tag">Vue.js</span><span class="skill-tag">TypeScript</span></div>
+                </div>
+            </div>
+
+            <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-sm">
+                <button class="accordion-btn w-full flex justify-between items-center p-6 text-left hover:bg-slate-50 transition">
+                    <div>
+                        <span class="text-xs font-bold text-indigo-600 block mb-1">2018.11 - 2019.04</span>
+                        <h3 class="text-xl font-bold text-slate-900">スマートオペレーションシステム（ロボット連携）</h3>
+                    </div>
+                    <span class="text-slate-400 transform transition-transform duration-300">▼</span>
+                </button>
+                <div class="accordion-content hidden p-6 border-t border-slate-100 bg-slate-50 text-sm">
+                    <p class="text-slate-700 mb-4">工場内故障対応の効率化。ロボット(ロボホン)とREST APIで連携し、モニターへの情報出力や発注メール自動送信機能を実装。</p>
+                    <div class="flex flex-wrap gap-2"><span class="skill-tag">Java</span><span class="skill-tag">Node.js</span><span class="skill-tag">REST API</span></div>
+                </div>
+            </div>
+
+            <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-sm text-slate-500">
+                <div class="p-6">
+                    <span class="text-xs font-bold block mb-1">2009.04 - 2015.09</span>
+                    <h3 class="text-lg font-bold">【キャリアの原点】生産ラインの機械メンテナンス・修理対応</h3>
+                    <p class="mt-2 text-sm italic text-slate-400">7年弱の現場経験で培った「徹底したトラブルシューティング能力」が現在のデバッグ・保守スキルの礎となっています。</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills" class="bg-slate-100 py-20 px-6 overflow-hidden">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center text-slate-800">保有スキル・経験スタック</h2>
+            
+            <div class="flex overflow-x-auto pb-8 gap-6 snap-x cursor-grab active:cursor-grabbing p-4" id="skill-slider" style="scrollbar-width: none; -ms-overflow-style: none;">
+                
+                <div class="flex-none w-72 bg-white p-6 rounded-xl shadow-md snap-center border-t-4 border-indigo-600">
+                    <div class="text-xl font-bold mb-4 flex items-center text-slate-800">
+                        <span class="mr-2">💻</span> 開発言語
+                    </div>
+                    <ul class="space-y-2 text-slate-600">
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>PHP</span><span class="text-xs text-indigo-500">実務 8年</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>Java</span><span class="text-xs text-indigo-500">実務多数</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>JavaScript</span><span class="text-xs text-indigo-500">実務多数</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>TypeScript</span><span class="text-xs text-indigo-500">実務経験</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>HTML / CSS</span><span class="text-xs text-indigo-500">実務経験</span></li>
+                    </ul>
+                </div>
+
+                <div class="flex-none w-72 bg-white p-6 rounded-xl shadow-md snap-center border-t-4 border-blue-500">
+                    <div class="text-xl font-bold mb-4 flex items-center text-slate-800">
+                        <span class="mr-2">⚡</span> フレームワーク
+                    </div>
+                    <ul class="space-y-2 text-slate-600">
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>Laravel</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>React</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>Vue.js</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>CakePHP</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>Node.js</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>Smarty</span></li>
+                    </ul>
+                </div>
+
+                <div class="flex-none w-72 bg-white p-6 rounded-xl shadow-md snap-center border-t-4 border-green-500">
+                    <div class="text-xl font-bold mb-4 flex items-center text-slate-800">
+                        <span class="mr-2">☁️</span> DB ・ インフラ
+                    </div>
+                    <ul class="space-y-2 text-slate-600">
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>MySQL / PostgreSQL</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>AuroraDB (AWS)</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>Amazon Web Services</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>Service Now</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>Linux / Winサーバ</span></li>
+                    </ul>
+                </div>
+
+                <div class="flex-none w-72 bg-white p-6 rounded-xl shadow-md snap-center border-t-4 border-pink-500">
+                    <div class="text-xl font-bold mb-4 flex items-center text-slate-800">
+                        <span class="mr-2">🔧</span> 担当工程 ・ ツール
+                    </div>
+                    <ul class="space-y-2 text-slate-600">
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>要件定義 ・ 設計</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>リリース ・ 運用保守</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>Git / GitLab</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>Photoshop / Illustrator</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>SEO対策 ・ サイト企画</span></li>
+                    </ul>
+                </div>
+
+                <div class="flex-none w-72 bg-white p-6 rounded-xl shadow-md snap-center border-t-4 border-orange-400">
+                    <div class="text-xl font-bold mb-4 flex items-center text-slate-800">
+                        <span class="mr-2">🔨</span> 強み・バックボーン
+                    </div>
+                    <ul class="space-y-2 text-slate-600">
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>機械メンテナンス (7年)</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>トラブル解決能力</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>一気通貫の開発経験</span></li>
+                        <li class="flex justify-between border-b pb-1 font-medium"><span>現場主義の設計思考</span></li>
+                    </ul>
+                </div>
+
+            </div>
+            <p class="text-center text-slate-400 text-xs mt-4">← 左右にスワイプ・ドラッグして確認できます →</p>
+        </div>
+    </section>
+    
+    <section id="vision" class="py-20 px-6 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center text-slate-800">今後の展望</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="vision-card p-6 rounded-2xl bg-slate-50 border-t-4 border-indigo-600 shadow-sm reveal">
+                    <div class="text-3xl mb-4">🚀</div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-900">モダン技術による価値の最大化</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        これまで培ったPHPやJavaの堅実なバックエンド技術に加え、ReactやTypeScriptといったモダンなフロントエンド技術をさらに深く追求します。ユーザー体験を向上させるUI/UXと、安定したシステム基盤の両立を実現できるエンジニアを目指します。
+                    </p>
+                </div>
+
+                <div class="vision-card p-6 rounded-2xl bg-slate-50 border-t-4 border-indigo-600 shadow-sm reveal">
+                    <div class="text-3xl mb-4">🏗️</div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-900">設計・アーキテクチャへの深化</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        要件定義や設計といった上流工程の経験を活かし、拡張性と保守性の高いシステムアーキテクチャの設計能力を磨きます。ビジネスの成長に合わせて柔軟に進化し続けられる、息の長いシステム開発に貢献したいと考えています。
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-indigo-900 text-white p-8 rounded-2xl text-center shadow-lg reveal">
+                <h3 class="text-xl font-bold mb-4">Message</h3>
+                <p class="text-indigo-100 leading-relaxed max-w-2xl mx-auto italic">
+                    「現場の課題を技術で解決する」という機械メンテナンス時代からの精神は変わりません。
+                    8年の経験を土台に、常に新しい技術を吸収し、チームとプロダクトの成長を支える存在であり続けたいと思います。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-slate-500"><p>© 2026 Katsunori Takaya. All rights reserved.</p></footer>
+</body>
+</html>
